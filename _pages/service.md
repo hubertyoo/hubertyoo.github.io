@@ -7,8 +7,13 @@ nav: true
 nav_order: 5
 ---
 
+## Workshop Organizer
+
+- [The 2nd Workshop on Efficient Reasoning at COLM 2026](https://wdlctc.github.io/efficient-reasoning-2026/)
+
 ## Program Committee Member
 
+- USENIX Security Symposium ('27 Cycle 1)
 - USENIX Security Symposium ('26 Cycle 1)
 - USENIX Security Symposium ('26 Cycle 2)
 - Conference on Computer and Communications Security (CCS) 2026 (Track A)
@@ -28,17 +33,21 @@ nav_order: 5
 
 ## Reviewer
 
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2027
 - International Conference on Learning Representations (ICLR) 2025 **(Notable Reviewer)**, 2026
 - IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP) 2026, 2027
 - Conference on Neural Information Processing Systems (NeurIPS) 2024, 2025
-- International Conference on Machine Learning (ICML) 2025
+- International Conference on Machine Learning (ICML) 2025, 2026
 - International Conference on Artificial Intelligence and Statistics (AISTATS) 2025, 2026
 - AAAI Conference on Artificial Intelligence (AAAI) 2026
+- Conference on Language Modeling (COLM) 2026
 - The Web Conference (WWW) 2025
 - ICLR Workshop on Secure and Trustworthy Large Language Models 2024
 - ACM Computing Surveys (CSUR) 2026
 - IEEE Transactions on Dependable and Secure Computing (TDSC) 2026
+- IEEE Transactions on Software Engineering (TSE) 2026
 - IEEE Transactions on Information Forensics and Security (TIFS) 2025
+- IEEE/ACM Transactions on Audio, Speech, and Language Processing (TASLP) 2025
 - IEEE Transactions on Knowledge and Data Engineering (TKDE) 2024
 - Journal of Orthopaedic Surgery 2025
 
