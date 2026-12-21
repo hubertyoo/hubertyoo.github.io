@@ -14,6 +14,7 @@ nav_order: 5
 ## Program Committee Member
 
 - USENIX Security Symposium ('27 Cycle 1)
+- USENIX Security Symposium ('27 Cycle 2)
 - USENIX Security Symposium ('26 Cycle 1)
 - USENIX Security Symposium ('26 Cycle 2)
 - Conference on Computer and Communications Security (CCS) 2026 (Track A)
